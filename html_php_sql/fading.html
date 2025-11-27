@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Centered Toggle Fade</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    #box {
+      width: 100px;
+      height: 100px;
+      background-color: coral;
+      display: none;
+      margin-top: 20px;
+    }
+
+    #fadeBtn {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<button id="fadeBtn">Toggle Fade</button>
+<div id="box"></div>
+
+<script>
+  let visible = false;
+
+  $('#fadeBtn').click(function() {
+    if (visible) {
+      $('#box').fadeOut(500);
+    } else {
+      $('#box').fadeIn(500);
+    }
+    visible = !visible;
+  });
+</script>
+
+</body>
+</html>
